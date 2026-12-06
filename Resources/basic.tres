@@ -1,0 +1,53 @@
+[gd_resource type="Theme" format=3 uid="uid://cuvs60yqch6xb"]
+
+[ext_resource type="FontFile" uid="uid://dh1jjlj76y2s1" path="res://Assets/boldpixels.ttf" id="1_7yewn"]
+[ext_resource type="FontFile" uid="uid://cyfhfl3fyeqne" path="res://Resources/diffusion/woff/diffusion-bold.woff" id="1_v18q6"]
+[ext_resource type="Texture2D" uid="uid://cagj4nmmb7a37" path="res://Resources/Themes/Border and Panels Menu Part 3/07 Border mini.png" id="2_equwx"]
+[ext_resource type="Texture2D" uid="uid://csarofgc2pja1" path="res://Resources/Themes/Border and Panels Menu Part 3/07 Border mini pressed.png" id="2_mjg5w"]
+[ext_resource type="Texture2D" uid="uid://dcqxhl7j3mdf3" path="res://Resources/Themes/Border and Panels Menu Part 3/07 Border mini hover.png" id="2_uuugt"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mjg5w"]
+texture = ExtResource("2_uuugt")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_uuugt"]
+texture = ExtResource("2_mjg5w")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bdogw"]
+texture = ExtResource("2_mjg5w")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_v18q6"]
+texture = ExtResource("2_equwx")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3oil5"]
+texture = ExtResource("2_mjg5w")
+texture_margin_left = 5.0
+texture_margin_top = 5.0
+texture_margin_right = 5.0
+texture_margin_bottom = 5.0
+
+[resource]
+Button/constants/h_separation = 8
+Button/font_sizes/font_size = 20
+Button/fonts/font = ExtResource("1_v18q6")
+Button/styles/hover = SubResource("StyleBoxTexture_mjg5w")
+Button/styles/hover_pressed = SubResource("StyleBoxTexture_uuugt")
+Button/styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_bdogw")
+Button/styles/normal = SubResource("StyleBoxTexture_v18q6")
+Button/styles/pressed = SubResource("StyleBoxTexture_3oil5")
+Label/fonts/font = ExtResource("1_7yewn")

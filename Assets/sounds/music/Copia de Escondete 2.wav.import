@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://brdvda4cy5m6u"
+path="res://.godot/imported/Copia de Escondete 2.wav-132fcb0b1c7822dc45e5e116a9137e5b.sample"
+
+[deps]
+
+source_file="res://Assets/sounds/music/Copia de Escondete 2.wav"
+dest_files=["res://.godot/imported/Copia de Escondete 2.wav-132fcb0b1c7822dc45e5e116a9137e5b.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

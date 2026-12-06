@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://dog7l3evfsrup"]
+
+[ext_resource type="Script" uid="uid://bnc1p1y74v5xe" path="res://Scripts/opciones.gd" id="1_vck7s"]
+
+[node name="Opciones" type="Control" unique_id=1158361122]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_vck7s")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1518433454]
+layout_mode = 0
+offset_left = -616.0
+offset_top = -352.0
+offset_right = 618.0
+offset_bottom = 348.0
+color = Color(0.38050234, 0.28677616, 0.15842697, 1)
+
+[node name="Botones" type="VBoxContainer" parent="." unique_id=1626860184]
+z_index = 1
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -155.0
+offset_top = -129.0
+offset_right = 125.5
+offset_bottom = 69.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="Volume" type="Button" parent="Botones" unique_id=582250397]
+z_index = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "VOLUMEN"
+
+[node name="Back" type="Button" parent="Botones" unique_id=802974957]
+z_index = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "VOLVER"
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=454611258]
+scale = Vector2(2.016265, 1.645611)
+zoom = Vector2(0.93, 0.93)
+
+[connection signal="pressed" from="Botones/Volume" to="." method="_on_volume_pressed"]
+[connection signal="pressed" from="Botones/Back" to="." method="_on_back_pressed"]

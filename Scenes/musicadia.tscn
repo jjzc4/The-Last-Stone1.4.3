@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dgk132dj1dffi"]
+
+[ext_resource type="AudioStream" uid="uid://c3awijeqxmjnq" path="res://Assets/sounds/music/Atmósfera 1 Día.wav" id="1_aidl6"]
+
+[node name="musicadia" type="AudioStreamPlayer2D" unique_id=1264848292]
+stream = ExtResource("1_aidl6")

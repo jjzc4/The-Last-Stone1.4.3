@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://cbvqum5aaual8"]
+
+[ext_resource type="Script" uid="uid://b53cfhvi8gmnt" path="res://Scripts/pescador.gd" id="1_5sabh"]
+[ext_resource type="PackedScene" uid="uid://c7lj42auwqepx" path="res://Scenes/interactable.tscn" id="2_5sabh"]
+[ext_resource type="Texture2D" uid="uid://di4ge1xohl8et" path="res://Assets/Npcs/Pescador.png" id="2_it4ps"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_358g3"]
+atlas = ExtResource("2_it4ps")
+region = Rect2(128, 0, 128, 137)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_358g3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5sabh"]
+radius = 41.798717
+height = 83.597435
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ql73s"]
+radius = 48.33634
+
+[node name="Pescador" type="Node2D" unique_id=861855262]
+scale = Vector2(0.31101432, 0.31101432)
+script = ExtResource("1_5sabh")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1805710701]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=150465710]
+sprite_frames = SubResource("SpriteFrames_ql73s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=926231786]
+position = Vector2(-6.430572, 9.645858)
+shape = SubResource("CapsuleShape2D_5sabh")
+
+[node name="interactable" parent="." unique_id=296964009 instance=ExtResource("2_5sabh")]
+collision_mask = 2
+interact_name = "Hablar con el pescador"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="interactable" unique_id=1877425850]
+position = Vector2(16.07643, 9.645858)
+shape = SubResource("CircleShape2D_ql73s")
