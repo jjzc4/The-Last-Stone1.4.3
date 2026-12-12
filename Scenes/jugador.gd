@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-const SPEED = 100
+const SPEED = 300
 @onready var sonido_pasos: AudioStreamPlayer2D = $sonido_pasos
 @onready var timer_pasos: Timer = $timer_pasos
 
