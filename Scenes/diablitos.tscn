@@ -504,7 +504,7 @@ animations = [{
 [node name="diablitos" type="Node2D" unique_id=296669081]
 
 [node name="Area2D-1" type="Area2D" parent="." unique_id=1749277117]
-position = Vector2(3.0517578e-05, -3.0517578e-05)
+position = Vector2(33, 46)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-1" unique_id=1532371285]
@@ -519,7 +519,7 @@ scale = Vector2(0.5833333, 0.63756615)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-13" type="Area2D" parent="." unique_id=471767993]
-position = Vector2(3.0517578e-05, -3.0517578e-05)
+position = Vector2(73, -4)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-13" unique_id=1737985866]
@@ -534,7 +534,7 @@ scale = Vector2(0.5833333, 0.63756615)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-14" type="Area2D" parent="." unique_id=229389635]
-position = Vector2(3.0517578e-05, -3.0517578e-05)
+position = Vector2(-1, 66)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-14" unique_id=1836939475]
@@ -549,7 +549,7 @@ scale = Vector2(0.5833333, 0.63756615)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-15" type="Area2D" parent="." unique_id=704016815]
-position = Vector2(3.0517578e-05, -3.0517578e-05)
+position = Vector2(-44, -61)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-15" unique_id=598235702]
@@ -564,6 +564,7 @@ scale = Vector2(0.5833333, 0.63756615)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-2" type="Area2D" parent="." unique_id=1569487821]
+position = Vector2(-74, 26)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-2" unique_id=77402223]
@@ -578,6 +579,7 @@ scale = Vector2(0.6282383, 0.7060605)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-3" type="Area2D" parent="." unique_id=96834753]
+position = Vector2(-69, -34)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-3" unique_id=255358620]
@@ -595,7 +597,7 @@ scale = Vector2(0.55958563, 0.60465103)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-4" type="Area2D" parent="." unique_id=375839572]
-position = Vector2(3.0517578e-05, -3.0517578e-05)
+position = Vector2(95, -23)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-4" unique_id=1362353887]
@@ -610,6 +612,7 @@ scale = Vector2(0.5833333, 0.63756615)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-5" type="Area2D" parent="." unique_id=1890118047]
+position = Vector2(38, 45)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-5" unique_id=2142145204]
@@ -624,6 +627,7 @@ scale = Vector2(0.6282383, 0.7060605)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-6" type="Area2D" parent="." unique_id=1455111517]
+position = Vector2(84, -21)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-6" unique_id=28466296]
@@ -638,7 +642,7 @@ scale = Vector2(0.55958563, 0.60465103)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-7" type="Area2D" parent="." unique_id=952914371]
-position = Vector2(3.0517578e-05, -3.0517578e-05)
+position = Vector2(-15, -93)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-7" unique_id=1458240750]
@@ -653,6 +657,7 @@ scale = Vector2(0.5833333, 0.63756615)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-8" type="Area2D" parent="." unique_id=1156241712]
+position = Vector2(-64, -62)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-8" unique_id=795923482]
@@ -667,6 +672,7 @@ scale = Vector2(0.6282383, 0.7060605)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-9" type="Area2D" parent="." unique_id=1155403717]
+position = Vector2(38, -37)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-9" unique_id=1163348830]
@@ -681,7 +687,7 @@ scale = Vector2(0.55958563, 0.60465103)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-10" type="Area2D" parent="." unique_id=1253544162]
-position = Vector2(3.0517578e-05, -3.0517578e-05)
+position = Vector2(104, -34)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-10" unique_id=1888894456]
@@ -696,6 +702,7 @@ scale = Vector2(0.5833333, 0.63756615)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-11" type="Area2D" parent="." unique_id=1690344843]
+position = Vector2(-71, -17)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-11" unique_id=137550602]
@@ -710,6 +717,7 @@ scale = Vector2(0.6282383, 0.7060605)
 shape = SubResource("CircleShape2D_gq7jo")
 
 [node name="Area2D-12" type="Area2D" parent="." unique_id=2005850559]
+position = Vector2(-76, -7)
 script = ExtResource("1_3sk6m")
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="Area2D-12" unique_id=412353700]

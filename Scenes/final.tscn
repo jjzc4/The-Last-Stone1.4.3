@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://cs4ienik25711"]
+
+[ext_resource type="Script" uid="uid://cv1po0pu8qx8w" path="res://Scripts/final.gd" id="1_trmy6"]
+[ext_resource type="FontFile" uid="uid://dh1jjlj76y2s1" path="res://Assets/boldpixels.ttf" id="2_adj38"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ql73s"]
+font = ExtResource("2_adj38")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v0s4m"]
+animations = [{
+"frames": [],
+"loop": 1,
+"name": &"bueno",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"malo",
+"speed": 5.0
+}, {
+"frames": [],
+"loop": 1,
+"name": &"secreto",
+"speed": 5.0
+}]
+
+[node name="Final" type="Control" unique_id=1471164095]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_trmy6")
+
+[node name="Texto" type="Label" parent="." unique_id=754788900]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 14.0
+label_settings = SubResource("LabelSettings_ql73s")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2130962044]
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"secreto"

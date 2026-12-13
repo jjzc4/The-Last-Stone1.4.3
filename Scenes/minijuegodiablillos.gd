@@ -14,11 +14,12 @@ var puede_disparar: bool = true
 func _ready() -> void:
 	resortera.play("idle")
 	
-	# Conectamos la señal de cada uno de los 5 diablillos hijos de $diablillos
-	if contenedor_diablillos:
-		for diab in contenedor_diablillos.get_children():
-			if diab.has_signal("diablillo_derrotado"):
-				diab.diablillo_derrotado.connect(_on_diablillo_derrotado)
+	var conectados := 0
+	for nodo in find_children("*", "Area2D", true, false):
+		if nodo.has_signal("diablillo_derrotado"):
+			nodo.diablillo_derrotado.connect(_on_diablillo_derrotado)
+			conectados += 1
+	print("Diablillos conectados: ", conectados)
 
 func _input(event: InputEvent) -> void:
 	if not puede_disparar or escena_piedra == null:
@@ -50,8 +51,9 @@ func _on_diablillo_derrotado() -> void:
 	diablillos_derrotados += 1
 	print("Diablillos caídos: ", diablillos_derrotados, " / ", total_diablillos)
 	
-	if diablillos_derrotados >= total_diablillos:
-		print("¡Ganaste! Todos los diablillos han caído.")
+	if diablillos_derrotados >= 5:
+		set_process_input(false)  # ya no se puede disparar
+		GameState.tiene_ladrillo = true
+		GameState.diablillos_completado = true
 		await get_tree().create_timer(2.0).timeout
-		# Aquí puedes volver a tu escena de la aldea:
-		# get_tree().change_scene_to_file("res://Scenes/aldea_principal.tscn")
+		get_tree().change_scene_to_file("res://Scenes/noche.tscn")

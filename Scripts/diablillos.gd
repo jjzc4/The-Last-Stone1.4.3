@@ -4,6 +4,8 @@ extends StaticBody2D
 
 func _ready() -> void:
 	interactable.interact = _on_interact
+	if GameState.diablillos_completado:
+		interactable.process_mode = Node.PROCESS_MODE_DISABLED
 	
 func _on_interact():
 	print("Peleando contra los diablillos")

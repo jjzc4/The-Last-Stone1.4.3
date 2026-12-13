@@ -1,10 +1,10 @@
 extends CharacterBody2D
 
-const SPEED = 300
+const SPEED = 150
 @onready var sonido_pasos: AudioStreamPlayer2D = $sonido_pasos
 @onready var timer_pasos: Timer = $timer_pasos
 
-func _physics_process(_delta: float) -> void:
+func _physics_process(delta: float) -> void:
 	# Lee las 4 direcciones configuradas para WASD
 	var direction := Input.get_vector(
 		"mover_izquierda",
