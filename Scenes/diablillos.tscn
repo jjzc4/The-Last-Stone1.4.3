@@ -706,7 +706,7 @@ animations = [{
 "speed": 5.0
 }]
 
-[node name="Diablillos" type="Node2D" unique_id=1048967494]
+[node name="minijuegodiablillos" type="Node2D" unique_id=1048967494]
 
 [node name="Fondo" type="Sprite2D" parent="." unique_id=309509465]
 position = Vector2(1.499989, -0.50001156)
@@ -756,12 +756,12 @@ shape = SubResource("CircleShape2D_wayu8")
 [node name="Resortera" type="AnimatedSprite2D" parent="." unique_id=1741671013]
 position = Vector2(-6, 196)
 sprite_frames = SubResource("SpriteFrames_k62yw")
-animation = &"drop"
-frame_progress = 0.6073264
+animation = &"stone_grab"
+frame_progress = 0.435781
 
 [node name="Cantuña" type="AnimatedSprite2D" parent="." unique_id=580854523]
 position = Vector2(-89.5, 234.75)
 scale = Vector2(0.9776786, 0.8607843)
 sprite_frames = SubResource("SpriteFrames_qnw0n")
 animation = &"idle"
-frame_progress = 0.23929214
+frame_progress = 0.501188

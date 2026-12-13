@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b6g8jct5d11y"]
+
+[ext_resource type="Texture2D" uid="uid://dgim2wxvxxviv" path="res://Assets/piedras.png" id="1_ijgo7"]
+[ext_resource type="Script" uid="uid://ckmfb3xckvi50" path="res://Scenes/piedra2.gd" id="1_oljlp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_uqy3v"]
+
+[node name="piedra" type="Area2D" unique_id=664222719]
+script = ExtResource("1_oljlp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1505972496]
+position = Vector2(-0.9999924, 6.0000076)
+scale = Vector2(0.47209302, 0.47706422)
+texture = ExtResource("1_ijgo7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1380282039]
+position = Vector2(0, 4)
+scale = Vector2(4, 4)
+shape = SubResource("CircleShape2D_uqy3v")
