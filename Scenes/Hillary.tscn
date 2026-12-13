@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://3cjl5crrbxau"]
+
+[ext_resource type="Script" uid="uid://b53cfhvi8gmnt" path="res://Scripts/pescador.gd" id="1_xcoiw"]
+[ext_resource type="Texture2D" uid="uid://bbayrydb3hjnl" path="res://Assets/Npcs/Hillary.png" id="2_xcoiw"]
+[ext_resource type="PackedScene" uid="uid://c7lj42auwqepx" path="res://Scenes/interactable.tscn" id="3_73o2c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xqa3b"]
+atlas = ExtResource("2_xcoiw")
+region = Rect2(0, 0, 110, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_73o2c"]
+atlas = ExtResource("2_xcoiw")
+region = Rect2(110, 0, 110, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p2gff"]
+atlas = ExtResource("2_xcoiw")
+region = Rect2(220, 0, 110, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_obet1"]
+atlas = ExtResource("2_xcoiw")
+region = Rect2(330, 0, 110, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d8w4a"]
+atlas = ExtResource("2_xcoiw")
+region = Rect2(440, 0, 110, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_loryy"]
+atlas = ExtResource("2_xcoiw")
+region = Rect2(550, 0, 110, 137)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xqa3b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_73o2c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p2gff")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_obet1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d8w4a")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_loryy")
+}],
+"loop": 2,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5sabh"]
+radius = 41.798717
+height = 83.597435
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ql73s"]
+radius = 57.87515
+
+[node name="Hillary" type="Node2D" unique_id=861855262]
+scale = Vector2(0.31101432, 0.31101432)
+script = ExtResource("1_xcoiw")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1805710701]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=150465710]
+sprite_frames = SubResource("SpriteFrames_ql73s")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.037863895
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=926231786]
+position = Vector2(-6.430572, 9.645858)
+shape = SubResource("CapsuleShape2D_5sabh")
+
+[node name="interactable" parent="." unique_id=296964009 instance=ExtResource("3_73o2c")]
+collision_mask = 2
+interact_name = "Hablar con Hillary"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="interactable" unique_id=1877425850]
+position = Vector2(-6.4305716, 12.861143)
+shape = SubResource("CircleShape2D_ql73s")

@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 Inventario="*uid://cxdvtrokssyvy"
 GameState="*uid://e1qiwa0anfq2"
+Dialogo="*uid://b4lo3pjeegfp0"
 
 [display]
 

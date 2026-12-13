@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cw0tlfoo5n3m0"]
+
+[ext_resource type="Script" uid="uid://b3hlgs85hra45" path="res://Scripts/creditos.gd" id="1_eml6v"]
+
+[node name="Creditos" type="Control" unique_id=361831696]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_eml6v")

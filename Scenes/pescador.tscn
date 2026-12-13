@@ -29,6 +29,7 @@ radius = 48.33634
 [node name="Pescador" type="Node2D" unique_id=861855262]
 scale = Vector2(0.31101432, 0.31101432)
 script = ExtResource("1_5sabh")
+nombre = "Pescador"
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1805710701]
 

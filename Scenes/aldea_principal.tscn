@@ -9,6 +9,10 @@
 [ext_resource type="Script" uid="uid://c4i1dbetq4tno" path="res://Scripts/puerta.gd" id="7_gj1y5"]
 [ext_resource type="Script" uid="uid://dcbyv6vqe0wk4" path="res://Scripts/pasar_a_la_noche.gd" id="8_3bmk2"]
 [ext_resource type="PackedScene" uid="uid://c7lj42auwqepx" path="res://Scenes/interactable.tscn" id="9_ocmsi"]
+[ext_resource type="PackedScene" uid="uid://ccqj40dkan0w4" path="res://Scenes/Pablo.tscn" id="10_0doj2"]
+[ext_resource type="PackedScene" uid="uid://diavavip3e31" path="res://Scenes/Josue.tscn" id="11_2lnvf"]
+[ext_resource type="PackedScene" uid="uid://ctmrahvmimx34" path="res://Scenes/Juan.tscn" id="12_iwr5a"]
+[ext_resource type="PackedScene" uid="uid://3cjl5crrbxau" path="res://Scenes/Hillary.tscn" id="13_joocm"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qri27"]
 texture = ExtResource("1_n4qln")
@@ -22206,7 +22210,7 @@ tile_set = SubResource("TileSet_ql73s")
 [node name="Jugador" parent="." unique_id=1881746534 instance=ExtResource("3_yfchu")]
 position = Vector2(0, 275)
 
-[node name="Camera2D2" type="Camera2D" parent="Jugador" unique_id=1123886600]
+[node name="Camera2D" type="Camera2D" parent="Jugador" unique_id=1123886600]
 zoom = Vector2(3, 3)
 limit_left = -990
 limit_top = -400
@@ -22234,10 +22238,14 @@ tile_set = SubResource("TileSet_nx1o5")
 position = Vector2(332, 259)
 script = ExtResource("7_gj1y5")
 next_scene_path = "res://Scenes/exterior_de_la_casa.tscn"
+entrada = "desde_aldea"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Puerta" unique_id=1763050550]
 position = Vector2(-332, 113)
 shape = SubResource("RectangleShape2D_p3wif")
+
+[node name="desde_exterior_de_la_casa" type="Marker2D" parent="Puerta" unique_id=1568845633]
+position = Vector2(-332, 81)
 
 [node name="Pasar a la noche" type="Area2D" parent="." unique_id=467340997]
 position = Vector2(8, -107)
@@ -22249,5 +22257,17 @@ interact_name = "Pasar a la noche"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pasar a la noche/interactable" unique_id=407700275]
 position = Vector2(4, 2.5)
 shape = SubResource("RectangleShape2D_ql73s")
+
+[node name="Pablo" parent="." unique_id=861855262 instance=ExtResource("10_0doj2")]
+position = Vector2(-367, 175)
+
+[node name="Josue" parent="." unique_id=1270178960 instance=ExtResource("11_2lnvf")]
+position = Vector2(-44, -54)
+
+[node name="Juan" parent="." unique_id=66885220 instance=ExtResource("12_iwr5a")]
+position = Vector2(319, 41)
+
+[node name="Hillary" parent="." unique_id=1209756851 instance=ExtResource("13_joocm")]
+position = Vector2(190, 156)
 
 [connection signal="body_entered" from="Puerta" to="Puerta" method="_on_body_entered"]

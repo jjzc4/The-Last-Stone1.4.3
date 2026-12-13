@@ -8,6 +8,7 @@
 [ext_resource type="Script" uid="uid://bjb75yijb520x" path="res://Scripts/escondite.gd" id="4_tbjwq"]
 [ext_resource type="Texture2D" uid="uid://ccsmu0ubm3cx2" path="res://Assets/Noche/diablo.png" id="5_kuxeu"]
 [ext_resource type="Script" uid="uid://dje61iadbr18a" path="res://Scripts/diablillos.gd" id="6_f3sdk"]
+[ext_resource type="Texture2D" uid="uid://dbqymfdwlylwv" path="res://Assets/videojuego diablillos/Diablillos sheet.png" id="9_tbjwq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
 size = Vector2(67, 65)
@@ -38,6 +39,21 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_56cvm")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_arg1m"]
+atlas = ExtResource("9_tbjwq")
+region = Rect2(1120, 0, 224, 198)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v0s4m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_arg1m")
 }],
 "loop": 1,
 "name": &"idle",
@@ -122,6 +138,12 @@ sprite_frames = SubResource("SpriteFrames_ql73s")
 animation = &"idle"
 autoplay = "idle"
 
+[node name="Puerta" parent="." index="11" unique_id=1625271713]
+position = Vector2(329, 330)
+
+[node name="desde_exterior_de_la_casa" parent="Puerta" index="1" unique_id=1568845633]
+position = Vector2(-324, -381)
+
 [node name="interactable" parent="Pasar a la noche" parent_id_path=PackedInt32Array(467340997) index="0" unique_id=296964009]
 interact_name = ""
 
@@ -129,7 +151,43 @@ interact_name = ""
 position = Vector2(272, -141)
 script = ExtResource("6_f3sdk")
 
-[node name="interactable" parent="Diablillos" index="0" unique_id=302686813 instance=ExtResource("2_m4ga1")]
+[node name="Diablillo1" type="AnimatedSprite2D" parent="Diablillos" index="0" unique_id=1486508759]
+position = Vector2(19.999998, -23.999998)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo2" type="AnimatedSprite2D" parent="Diablillos" index="1" unique_id=285705778]
+position = Vector2(-39.999992, -23.999998)
+scale = Vector2(-0.17538394, 0.20427221)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo3" type="AnimatedSprite2D" parent="Diablillos" index="2" unique_id=870982534]
+position = Vector2(-9.999998, -52.999996)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo4" type="AnimatedSprite2D" parent="Diablillos" index="3" unique_id=891379758]
+position = Vector2(-95.999985, -61.999992)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo5" type="AnimatedSprite2D" parent="Diablillos" index="4" unique_id=356823519]
+position = Vector2(75.99999, -96.00001)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo6" type="AnimatedSprite2D" parent="Diablillos" index="5" unique_id=6211127]
+position = Vector2(-446.00003, -67.99999)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="interactable" parent="Diablillos" index="6" unique_id=302686813 instance=ExtResource("2_m4ga1")]
 interact_name = "Enfrentar a los diablillos"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Diablillos/interactable" index="0" unique_id=174159185]
