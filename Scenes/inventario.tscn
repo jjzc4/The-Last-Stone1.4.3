@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cxsbifsp38enl"]
+
+[ext_resource type="Texture2D" uid="uid://dcju8vmqk54ht" path="res://Assets/items/Cruz_completa.png" id="1_lkne6"]
+[ext_resource type="Texture2D" uid="uid://4ovknsvpiyfq" path="res://Assets/items/agua_bendita.png" id="2_w8c2t"]
+
+[node name="InventarioUI" type="CanvasLayer" unique_id=488339330]
+
+[node name="SlotCruz" type="HBoxContainer" parent="." unique_id=409762603]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="SlotCruz" unique_id=691168095]
+layout_mode = 2
+texture = ExtResource("1_lkne6")
+expand_mode = 3
+
+[node name="SlotLadrillo" type="HBoxContainer" parent="." unique_id=669790818]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="SlotLadrillo" unique_id=1011610276]
+layout_mode = 2
+texture = ExtResource("1_lkne6")
+expand_mode = 3
+
+[node name="SlotAgua" type="HBoxContainer" parent="." unique_id=34371336]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="SlotAgua" unique_id=415306563]
+layout_mode = 2
+texture = ExtResource("2_w8c2t")
+expand_mode = 3
+
+[node name="GridContainer" type="GridContainer" parent="." unique_id=651811883]
+offset_right = 40.0
+offset_bottom = 40.0

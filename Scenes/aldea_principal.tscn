@@ -22197,13 +22197,12 @@ tile_set = SubResource("TileSet_ql73s")
 [node name="Jugador" parent="." unique_id=1881746534 instance=ExtResource("3_yfchu")]
 position = Vector2(0, 275)
 
-[node name="Camera2D" type="Camera2D" parent="Jugador" unique_id=1664528633]
-zoom = Vector2(2, 2)
-limit_enabled = false
-limit_left = -336
-limit_top = -160
-limit_right = 367
-limit_bottom = 225
+[node name="Camera2D2" type="Camera2D" parent="Jugador" unique_id=1123886600]
+zoom = Vector2(3, 3)
+limit_left = -990
+limit_top = -400
+limit_right = 750
+limit_bottom = 460
 
 [node name="sonido_pasos" type="AudioStreamPlayer2D" parent="Jugador" unique_id=147050927]
 stream = ExtResource("4_ro4mc")
