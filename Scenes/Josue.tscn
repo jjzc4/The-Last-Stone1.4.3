@@ -1,0 +1,86 @@
+[gd_scene format=3 uid="uid://diavavip3e31"]
+
+[ext_resource type="Script" uid="uid://b53cfhvi8gmnt" path="res://Scripts/pescador.gd" id="1_qfqgt"]
+[ext_resource type="Texture2D" uid="uid://bfocn3umsowep" path="res://Assets/Npcs/Josue.png" id="2_qfqgt"]
+[ext_resource type="PackedScene" uid="uid://c7lj42auwqepx" path="res://Scenes/interactable.tscn" id="3_m73f6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wp2ui"]
+atlas = ExtResource("2_qfqgt")
+region = Rect2(0, 0, 112, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m73f6"]
+atlas = ExtResource("2_qfqgt")
+region = Rect2(112, 0, 112, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vcxwp"]
+atlas = ExtResource("2_qfqgt")
+region = Rect2(224, 0, 112, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0fr61"]
+atlas = ExtResource("2_qfqgt")
+region = Rect2(336, 0, 112, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p7f7d"]
+atlas = ExtResource("2_qfqgt")
+region = Rect2(448, 0, 112, 137)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4mli7"]
+atlas = ExtResource("2_qfqgt")
+region = Rect2(560, 0, 112, 137)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wp2ui")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m73f6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vcxwp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0fr61")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p7f7d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4mli7")
+}],
+"loop": 2,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5sabh"]
+radius = 41.798717
+height = 83.597435
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ql73s"]
+radius = 57.87515
+
+[node name="Josue" type="Node2D" unique_id=861855262]
+scale = Vector2(0.31101432, 0.31101432)
+script = ExtResource("1_qfqgt")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1805710701]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=150465710]
+sprite_frames = SubResource("SpriteFrames_ql73s")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.3835163
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=926231786]
+position = Vector2(-6.430572, 9.645858)
+shape = SubResource("CapsuleShape2D_5sabh")
+
+[node name="interactable" parent="." unique_id=296964009 instance=ExtResource("3_m73f6")]
+collision_mask = 2
+interact_name = "Hablar con Josue"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="interactable" unique_id=1877425850]
+position = Vector2(-6.4305716, 12.861143)
+shape = SubResource("CircleShape2D_ql73s")

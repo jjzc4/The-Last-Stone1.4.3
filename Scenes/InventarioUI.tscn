@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://r4mn75rfsj1d"]
+
+[ext_resource type="Script" uid="uid://cxdvtrokssyvy" path="res://Scripts/inventario.gd" id="1_hthux"]
+[ext_resource type="Texture2D" uid="uid://q8urw6b84fww" path="res://Assets/inventario/casilla.png" id="2_16ttb"]
+[ext_resource type="Texture2D" uid="uid://3lpf5184lwjw" path="res://Assets/inventario/ladrillo.png" id="3_g2yea"]
+[ext_resource type="Texture2D" uid="uid://byjp7g4xj1gru" path="res://Assets/inventario/cruz.png" id="4_nddmo"]
+[ext_resource type="Texture2D" uid="uid://dup2hyj65xcp8" path="res://Assets/inventario/agua.png" id="5_fw0qu"]
+
+[node name="InventarioUI" type="CanvasLayer" unique_id=1930273781]
+script = ExtResource("1_hthux")
+
+[node name="Barra" type="HBoxContainer" parent="." unique_id=1866661057]
+texture_filter = 1
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 88.0
+offset_bottom = 32.0
+theme_override_constants/separation = 4
+
+[node name="SlotLadrillo" type="TextureRect" parent="Barra" unique_id=915110389]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture = ExtResource("2_16ttb")
+expand_mode = 1
+
+[node name="Icono" type="TextureRect" parent="Barra/SlotLadrillo" unique_id=2065023136]
+visible = false
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 20.0
+offset_bottom = 20.0
+texture = ExtResource("3_g2yea")
+expand_mode = 1
+
+[node name="SlotCruz" type="TextureRect" parent="Barra" unique_id=413848565]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture = ExtResource("2_16ttb")
+expand_mode = 1
+
+[node name="Icono" type="TextureRect" parent="Barra/SlotCruz" unique_id=1219990722]
+visible = false
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 20.0
+offset_bottom = 20.0
+texture = ExtResource("4_nddmo")
+expand_mode = 1
+
+[node name="Cantidad" type="Label" parent="Barra/SlotCruz" unique_id=2017619136]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 14.0
+offset_right = 24.0
+offset_bottom = 25.0
+theme_override_colors/font_outline_color = Color(0.1, 0.086, 0.145, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 8
+text = "0/3"
+horizontal_alignment = 2
+
+[node name="SlotAgua" type="TextureRect" parent="Barra" unique_id=634421547]
+custom_minimum_size = Vector2(24, 24)
+layout_mode = 2
+texture = ExtResource("2_16ttb")
+expand_mode = 1
+
+[node name="Icono" type="TextureRect" parent="Barra/SlotAgua" unique_id=1338747867]
+visible = false
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 20.0
+offset_bottom = 20.0
+texture = ExtResource("5_fw0qu")
+expand_mode = 1

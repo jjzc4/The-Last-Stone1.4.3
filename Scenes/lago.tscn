@@ -1164,10 +1164,14 @@ wait_time = 0.35
 [node name="Puerta" type="Area2D" parent="." unique_id=772050108]
 script = ExtResource("4_dprq7")
 next_scene_path = "res://Scenes/exterior_de_la_casa.tscn"
+entrada = "desde_lago"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Puerta" unique_id=159465769]
 position = Vector2(-332, 113)
 shape = SubResource("RectangleShape2D_cdoat")
+
+[node name="desde_exterior_de_la_casa" type="Marker2D" parent="Puerta" unique_id=535153214]
+position = Vector2(-310, 114)
 
 [node name="Pescador" parent="." unique_id=861855262 instance=ExtResource("5_cdoat")]
 position = Vector2(157, 111)

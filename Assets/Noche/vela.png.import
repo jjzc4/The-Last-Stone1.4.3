@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://5n1vxjqymkx3"
-path="res://.godot/imported/Hillary.png-2272dde44bf0583c7a2f3d9acd5b2c3a.ctex"
+uid="uid://bs0fqf5v8ftc8"
+path="res://.godot/imported/vela.png-ef4c1f29fccc17dc035b94d3e525e18b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Scenes/Hillary.png"
-dest_files=["res://.godot/imported/Hillary.png-2272dde44bf0583c7a2f3d9acd5b2c3a.ctex"]
+source_file="res://Assets/Noche/vela.png"
+dest_files=["res://.godot/imported/vela.png-ef4c1f29fccc17dc035b94d3e525e18b.ctex"]
 
 [params]
 

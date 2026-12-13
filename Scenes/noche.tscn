@@ -1,0 +1,195 @@
+[gd_scene format=4 uid="uid://d3ry1xyb3834n"]
+
+[ext_resource type="PackedScene" uid="uid://c8spxmgf2db1l" path="res://Scenes/aldea_principal.tscn" id="1_8h0ug"]
+[ext_resource type="Script" uid="uid://ugjknv080q4m" path="res://Scripts/escondite_2.gd" id="2_56cvm"]
+[ext_resource type="PackedScene" uid="uid://c7lj42auwqepx" path="res://Scenes/interactable.tscn" id="2_m4ga1"]
+[ext_resource type="PackedScene" uid="uid://dvto31y55wmfl" path="res://Scenes/vela.tscn" id="2_y62av"]
+[ext_resource type="Texture2D" uid="uid://bvphdfqtj8iu7" path="res://Assets/Noche/Caja_cruz.png" id="4_ivufu"]
+[ext_resource type="Script" uid="uid://bjb75yijb520x" path="res://Scripts/escondite.gd" id="4_tbjwq"]
+[ext_resource type="Texture2D" uid="uid://ccsmu0ubm3cx2" path="res://Assets/Noche/diablo.png" id="5_kuxeu"]
+[ext_resource type="Script" uid="uid://dje61iadbr18a" path="res://Scripts/diablillos.gd" id="6_f3sdk"]
+[ext_resource type="Texture2D" uid="uid://dbqymfdwlylwv" path="res://Assets/videojuego diablillos/Diablillos sheet.png" id="9_tbjwq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
+size = Vector2(67, 65)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v0s4m"]
+size = Vector2(37.59349, 35.735962)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f3sdk"]
+atlas = ExtResource("5_kuxeu")
+region = Rect2(136, 0, 68, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hih53"]
+atlas = ExtResource("5_kuxeu")
+region = Rect2(340, 0, 68, 74)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_56cvm"]
+atlas = ExtResource("5_kuxeu")
+region = Rect2(544, 0, 68, 74)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f3sdk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hih53")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_56cvm")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_arg1m"]
+atlas = ExtResource("9_tbjwq")
+region = Rect2(1120, 0, 224, 198)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_v0s4m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_arg1m")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sdhfp"]
+size = Vector2(78, 48.5)
+
+[node name="Noche" unique_id=1578198583 instance=ExtResource("1_8h0ug")]
+
+[node name="Decoraciones2" parent="." index="0" unique_id=290005365]
+tile_map_data = PackedByteArray("AAD//wcAAQAJAAgAAAAAAAgAAQAFAAcAAAAAAAcAAQAGAAkAAAAAAAYAAQAFAAcAAAD//wgAAQAIAAYAAAD//wkAAQAIAAgAAAAAAAkAAQAIAAUAAAAAAAoAAQAGAAUAAAAAAAsAAQAGAAYAAAD//woAAQAIAAUAAAD//wYAAQAJAAcAAAD//wUAAQAIAAgAAAAAAAUAAQAGAAgAAAD//wsAAQAIAAYAAAD6//b/AAAAABUAAAD6//f/AAAAABYAAAD6//j/AAAAABcAAAD6//n/AAAFABIAAAD7//b/AAABABUAAAD7//f/AAABABYAAAD7//j/AAABABcAAAD7//n/AAABABgAAAD8//b/AAACABUAAAD8//f/AAACABYAAAD8//j/AAACABcAAAD8//n/AAACABgAAAADAPb/AAAAABUAAAADAPf/AAAAABYAAAADAPj/AAAAABcAAAADAPn/AAAAABgAAAAEAPb/AAABABUAAAAEAPf/AAABABYAAAAEAPj/AAABABcAAAAEAPn/AAAGABMAAAAFAPb/AAACABUAAAAFAPf/AAACABYAAAAFAPj/AAACABcAAAAFAPn/AAAHABMAAADc/wYAAAAMAAYAAADd/wYAAAANAAYAAADc/wUAAAAMAAYAAADd/wUAAAANAAYAAADc/wQAAAAMAAYAAADd/wQAAAANAAYAAAAMAPv/AAAGABUAAAAMAPz/AAAGABYAAAAMAP3/AAAGABcAAAANAPv/AAAHABUAAAANAPz/AAAHABYAAAANAP3/AAAHABcAAAAOAPv/AAAIABUAAAAOAPz/AAAIABYAAAAOAP3/AAAIABcAAAAPAPv/AAAJABUAAAAPAPz/AAAJABYAAAAPAP3/AAAJABcAAAAHAPv/AAAGABUAAAAHAPz/AAAGABYAAAAHAP3/AAAGABcAAAAIAPv/AAAHABUAAAAIAPz/AAAHABYAAAAIAP3/AAAHABcAAAAJAPv/AAAIABUAAAAJAPz/AAAIABYAAAAJAP3/AAAIABcAAAAKAPv/AAAJABUAAAAKAPz/AAAJABYAAAAKAP3/AAAJABcAAAAVAPr/AAAKABUAAAAVAPv/AAAKABYAAAAVAPz/AAAKABcAAAAVAP3/AAAGABIAAAAWAPr/AAALABUAAAAWAPv/AAALABYAAAAWAPz/AAALABcAAAAWAP3/AAALABgAAAAXAPr/AAAMABUAAAAXAPv/AAAMABYAAAAXAPz/AAAMABcAAAAXAP3/AAAMABgAAAAYAPr/AAANABUAAAAYAPv/AAANABYAAAAYAPz/AAANABcAAAAYAP3/AAANABgAAAAZAPr/AAAOABUAAAAZAPv/AAAOABYAAAAZAPz/AAAOABcAAAAZAP3/AAAEABIAAAATAAUAAAAKABUAAAATAAYAAAAKABYAAAATAAcAAAAKABcAAAATAAgAAAAKABgAAAAUAAUAAAALABUAAAAUAAYAAAALABYAAAAUAAcAAAALABcAAAAUAAgAAAALABgAAAAVAAUAAAAMABUAAAAVAAYAAAAMABYAAAAVAAcAAAAMABcAAAAVAAgAAAAMABgAAAAWAAUAAAANABUAAAAWAAYAAAANABYAAAAWAAcAAAANABcAAAAWAAgAAAAEABQAAAAXAAUAAAAOABUAAAAXAAYAAAAOABYAAAAXAAcAAAAOABcAAAAXAAgAAAAFABQAAAAYAAUAAAAKABUAAAAYAAYAAAAKABYAAAAYAAcAAAAKABcAAAAYAAgAAAAEABMAAAAZAAUAAAALABUAAAAZAAYAAAALABYAAAAZAAcAAAALABcAAAAZAAgAAAAFABMAAAAaAAUAAAAMABUAAAAaAAYAAAAMABYAAAAaAAcAAAAMABcAAAAaAAgAAAAMABgAAAAbAAUAAAANABUAAAAbAAYAAAANABYAAAAbAAcAAAANABcAAAAbAAgAAAANABgAAAAcAAUAAAAOABUAAAAcAAYAAAAOABYAAAAcAAcAAAAOABcAAAAcAAgAAAAOABgAAAD2//r/AAADAB0AAAD2//v/AAADAB4AAAD2//z/AAADAB8AAAD2//3/AAADACAAAAD3//r/AAAEAB0AAAD3//v/AAAEAB4AAAD3//z/AAAEAB8AAAD3//3/AAAEABMAAAD4//r/AAAFAB0AAAD4//v/AAAFAB4AAAD4//z/AAAFAB8AAAD4//3/AAAFABMAAADp//r/AAAGAB0AAADp//v/AAAGAB4AAADp//z/AAAGAB8AAADp//3/AAAGACAAAADq//r/AAAHAB0AAADq//v/AAAHAB4AAADq//z/AAAHAB8AAADq//3/AAAHACAAAADr//r/AAAIAB0AAADr//v/AAAIAB4AAADr//z/AAAIAB8AAADr//3/AAAEABQAAADs//r/AAAJAB0AAADs//v/AAAJAB4AAADs//z/AAAJAB8AAADs//3/AAAFABQAAADl/wgAAAAKACkAAADl/wkAAAAKACoAAADl/woAAAAKACsAAADl/wsAAAAFABIAAADm/wgAAAALACkAAADm/wkAAAALACoAAADm/woAAAALACsAAADm/wsAAAALACwAAADn/wgAAAAMACkAAADn/wkAAAAMACoAAADn/woAAAAMACsAAADn/wsAAAAMACwAAADj//r/AAAAABkAAADj//v/AAAAABoAAADj//z/AAAAABsAAADj//3/AAAFABIAAADk//r/AAABABkAAADk//v/AAABABoAAADk//z/AAABABsAAADk//3/AAABABwAAADl//r/AAACABkAAADl//v/AAACABoAAADl//z/AAACABsAAADl//3/AAACABwAAADm//r/AAADABkAAADm//v/AAADABoAAADm//z/AAADABsAAADm//3/AAADABwAAADn//r/AAAEABkAAADn//v/AAAEABoAAADn//z/AAAEABsAAADn//3/AAAFABIAAADt/wMAAAAKAB0AAADt/wQAAAAKAB4AAADt/wUAAAAKAB8AAADt/wYAAAAKACAAAADu/wMAAAALAB0AAADu/wQAAAALAB4AAADu/wUAAAALAB8AAADu/wYAAAALACAAAADv/wMAAAAMAB0AAADv/wQAAAAMAB4AAADv/wUAAAAMAB8AAADv/wYAAAAMACAAAADw/wMAAAANAB0AAADw/wQAAAANAB4AAADw/wUAAAANAB8AAADw/wYAAAAEABMAAADx/wMAAAAOAB0AAADx/wQAAAAOAB4AAADx/wUAAAAOAB8AAADx/wYAAAAFABMAAAD1/wMAAAAFABkAAAD1/wQAAAAFABoAAAD1/wUAAAAFABsAAAD1/wYAAAAFABwAAAD2/wMAAAAGABkAAAD2/wQAAAAGABoAAAD2/wUAAAAGABsAAAD2/wYAAAAGABwAAAD3/wMAAAAHABkAAAD3/wQAAAAHABoAAAD3/wUAAAAHABsAAAD3/wYAAAAHABwAAAD4/wMAAAAIABkAAAD4/wQAAAAIABoAAAD4/wUAAAAIABsAAAD4/wYAAAAHABIAAAD5/wMAAAAJABkAAAD5/wQAAAAJABoAAAD5/wUAAAAJABsAAAD5/wYAAAAJABwAAAAGAAMAAAAAACkAAAAGAAQAAAAAACoAAAAGAAUAAAAAACsAAAAGAAYAAAAGABMAAAAHAAMAAAABACkAAAAHAAQAAAABACoAAAAHAAUAAAABACsAAAAHAAYAAAAHABMAAAAIAAMAAAACACkAAAAIAAQAAAACACoAAAAIAAUAAAACACsAAAAIAAYAAAACACwAAAAJAAMAAAADACkAAAAJAAQAAAADACoAAAAJAAUAAAADACsAAAAJAAYAAAADACwAAAAKAAMAAAAEACkAAAAKAAQAAAAEACoAAAAKAAUAAAAEACsAAAAKAAYAAAAEACwAAAANAAMAAAANABkAAAANAAQAAAANABoAAAANAAUAAAANABsAAAANAAYAAAANABwAAAAOAAMAAAAOABkAAAAOAAQAAAAOABoAAAAOAAUAAAAOABsAAAAOAAYAAAAOABwAAAAPAAMAAAAPABkAAAAPAAQAAAAPABoAAAAPAAUAAAAPABsAAAAPAAYAAAAEABIAAADy//r/AAANACkAAADy//v/AAANACoAAADy//z/AAANACsAAADy//3/AAAFABIAAADz//r/AAAOACkAAADz//v/AAAOACoAAADz//z/AAAOACsAAADz//3/AAAOACwAAAD0//r/AAAPACkAAAD0//v/AAAPACoAAAD0//z/AAAPACsAAAD0//3/AAAPACwAAADi/wYAAAAGABAAAADi/wUAAAAGABAAAADi/wQAAAAGABAAAADi/wMAAAAGAA8AAADi//3/AAAGABEAAADi//z/AAAGABAAAADi//v/AAAGABAAAADi//r/AAAGABAAAADh//n/AAAFAA8AAADi//n/AAAEAA8AAADh/wcAAAAFABEAAADi/wcAAAAGAA0AAADg/wcAAAAFABEAAADf/wcAAAAFABEAAADe/wcAAAAGAA8AAADb/wcAAAAEAA8AAADa/wcAAAAFABEAAADZ/wcAAAAFABEAAADY/wcAAAAFABEAAADX/wYAAAAEABAAAADX/wcAAAAFAA0AAADX//r/AAAEABAAAADX//v/AAAEABAAAADX//z/AAAEABAAAADX//3/AAAEABAAAADX//7/AAAEABAAAADX////AAAEABAAAADX/wAAAAAEABAAAADX/wEAAAAEABAAAADX/wIAAAAEABAAAADX/wMAAAAEABAAAADX/wQAAAAEABAAAADX/wUAAAAEABAAAADX//n/AAAGAA8AAADY//n/AAAFAA8AAADZ//n/AAAFAA8AAADa//n/AAAFAA8AAADb//n/AAAFAA8AAADc//n/AAAFAA8AAADd//n/AAAFAA8AAADe//n/AAAFAA8AAADf//n/AAAFAA8AAADg//n/AAAFAA8AAAALAPz/AAAGABIAAAALAP3/AAAEABIAAAAGAPz/AAAFABIAAAAGAP3/AAAHABIAAADx/w0AAAACAA4AAAD2/woAAAACAA4AAADm/wUAAAACAA4AAADo//f/AAACAA4AAAD2//T/AAACAA4AAADz//f/AAACAA4AAAAKAPj/AAACAA4AAAANAPX/AAACAA4AAAAWAPj/AAACAA4AAAAcAPT/AAACAA4AAAAfAP7/AAACAA4AAAAgAAYAAAACAA4AAAAbAAQAAAACAA4AAAAfAAwAAAACAA4AAAAaAA8AAAACAA4AAAAWAA0AAAACAA4AAAAOABAAAAACAA4AAAAIAA8AAAACAA4AAAAGABMAAAACAA4AAAD4/xIAAAACAA4AAAD0/w8AAAACAA4AAADs/xIAAAACAA8AAADu/w4AAAACAA8AAADf/xIAAAACAA8AAADf/wkAAAACAA8AAADr//j/AAACAA8AAADz//P/AAACAA8AAADg//f/AAACAA8AAAAIAPn/AAACAA8AAAABAPj/AAACAA8AAAAIAPP/AAACAA8AAAAYAPX/AAACAA8AAAAdAPr/AAACAA8AAAAgAAMAAAACAA8AAAAXAAQAAAACAA8AAAAfAAoAAAACAA8AAAAbAA4AAAACAA8AAAAUABMAAAACAA8AAADY/xQAAAAFAAwAAADX/xQAAAAFAAwAAADW/xQAAAAFAAwAAADV/xQAAAAFAAwAAADU/xQAAAAFAAwAAADT/xQAAAAFAAwAAADS/xQAAAAFAAwAAADR/xQAAAAFAAwAAADQ/xQAAAAFAAwAAADP/xQAAAAFAAwAAADP/xMAAAACAAwAAADQ/xMAAAACAAwAAADR/xMAAAACAAwAAADS/xMAAAACAAwAAADT/xMAAAACAAwAAADU/xMAAAACAAwAAADV/xMAAAACAAwAAADW/xMAAAACAAwAAADX/xMAAAACAAwAAADY/xMAAAACAAwAAADO/xQAAAAGAAwAAADO/xMAAAAGAAwAAADO/xIAAAAGAAwAAADO/xEAAAAGAAwAAADN/xEAAAAGAAwAAADN/xIAAAAGAAwAAADN/xMAAAAGAAwAAADN/xQAAAAGAAwAAADN/xAAAAAGAAwAAADO/xAAAAAGAAwAAADS//L/AAAHAAwAAADS//P/AAAHAAwAAADT//P/AAAHAAwAAADT//L/AAAHAAwAAADU//L/AAAHAAwAAADU//P/AAAHAAwAAADU//T/AAAHAAwAAADT//T/AAAHAAwAAADS//T/AAAHAAwAAAA=")
+
+[node name="esncondite2" type="StaticBody2D" parent="Decoraciones2" index="0" unique_id=733829335]
+z_index = 1
+position = Vector2(-290, -150)
+script = ExtResource("2_56cvm")
+lugar = "arbusto"
+
+[node name="interactable" parent="Decoraciones2/esncondite2" index="0" unique_id=296964009 instance=ExtResource("2_m4ga1")]
+interact_name = "Esconder el ladrillo"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Decoraciones2/esncondite2/interactable" index="0" unique_id=1725787837]
+z_index = 1
+position = Vector2(-422.5, -50.5)
+shape = SubResource("RectangleShape2D_ql73s")
+
+[node name="escondite1" type="StaticBody2D" parent="Casas y decoraciones" parent_id_path=PackedInt32Array(2142695160) index="0" unique_id=1709846964]
+z_index = 1
+script = ExtResource("4_tbjwq")
+lugar = "casa"
+
+[node name="interactable" parent="Casas y decoraciones/escondite1" index="0" unique_id=243433030 instance=ExtResource("2_m4ga1")]
+interact_name = "Esconder el ladrillo"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Casas y decoraciones/escondite1/interactable" index="0" unique_id=1493095752]
+z_index = 1
+position = Vector2(-424, -50)
+shape = SubResource("RectangleShape2D_ql73s")
+
+[node name="Jugador" parent="." index="5" unique_id=1881746534]
+z_index = 2
+position = Vector2(9, -48)
+
+[node name="Vela" parent="Jugador" index="6" unique_id=467275451 instance=ExtResource("2_y62av")]
+position = Vector2(-12, -11)
+
+[node name="Oscuridad" type="CanvasModulate" parent="." index="8" unique_id=1837973520]
+color = Color(0.35454032, 0.26468584, 0.67583436, 1)
+
+[node name="CajaCruz" type="Sprite2D" parent="." index="9" unique_id=1871748207]
+position = Vector2(361.375, -153.875)
+scale = Vector2(0.16191714, 0.15101522)
+texture = ExtResource("4_ivufu")
+
+[node name="escondite3" type="StaticBody2D" parent="CajaCruz" index="0" unique_id=1096422042]
+z_index = 1
+position = Vector2(-57.900024, -47.18068)
+script = ExtResource("4_tbjwq")
+
+[node name="interactable" parent="CajaCruz/escondite3" index="0" unique_id=121705611 instance=ExtResource("2_m4ga1")]
+interact_name = "Esconder el ladrillo"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CajaCruz/escondite3/interactable" index="0" unique_id=738286456]
+z_index = 1
+position = Vector2(55.584084, 52.974777)
+scale = Vector2(3.0557704, 3.8694825)
+shape = SubResource("RectangleShape2D_ql73s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CajaCruz/escondite3" index="1" unique_id=1535514877]
+z_index = 2
+position = Vector2(58.671387, 49.66382)
+scale = Vector2(4.435647, -4.261885)
+shape = SubResource("RectangleShape2D_v0s4m")
+
+[node name="Diablo" type="AnimatedSprite2D" parent="." index="10" unique_id=1550717423]
+z_index = 2
+position = Vector2(3, -163)
+scale = Vector2(1.2330146, 1.1981672)
+sprite_frames = SubResource("SpriteFrames_ql73s")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Puerta" parent="." index="11" unique_id=1625271713]
+position = Vector2(329, 330)
+
+[node name="desde_exterior_de_la_casa" parent="Puerta" index="1" unique_id=1568845633]
+position = Vector2(-324, -381)
+
+[node name="interactable" parent="Pasar a la noche" parent_id_path=PackedInt32Array(467340997) index="0" unique_id=296964009]
+interact_name = ""
+
+[node name="Diablillos" type="StaticBody2D" parent="." index="13" unique_id=694986332]
+position = Vector2(272, -141)
+script = ExtResource("6_f3sdk")
+
+[node name="Diablillo1" type="AnimatedSprite2D" parent="Diablillos" index="0" unique_id=1486508759]
+position = Vector2(19.999998, -23.999998)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo2" type="AnimatedSprite2D" parent="Diablillos" index="1" unique_id=285705778]
+position = Vector2(-39.999992, -23.999998)
+scale = Vector2(-0.17538394, 0.20427221)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo3" type="AnimatedSprite2D" parent="Diablillos" index="2" unique_id=870982534]
+position = Vector2(-9.999998, -52.999996)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo4" type="AnimatedSprite2D" parent="Diablillos" index="3" unique_id=891379758]
+position = Vector2(-95.999985, -61.999992)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo5" type="AnimatedSprite2D" parent="Diablillos" index="4" unique_id=356823519]
+position = Vector2(75.99999, -96.00001)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="Diablillo6" type="AnimatedSprite2D" parent="Diablillos" index="5" unique_id=6211127]
+position = Vector2(-446.00003, -67.99999)
+scale = Vector2(0.16357179, 0.17504825)
+sprite_frames = SubResource("SpriteFrames_v0s4m")
+animation = &"idle"
+
+[node name="interactable" parent="Diablillos" index="6" unique_id=302686813 instance=ExtResource("2_m4ga1")]
+interact_name = "Enfrentar a los diablillos"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Diablillos/interactable" index="0" unique_id=174159185]
+position = Vector2(2, 3)
+shape = SubResource("RectangleShape2D_sdhfp")

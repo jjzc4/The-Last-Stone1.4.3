@@ -238,7 +238,7 @@ gizmo_extents = 773.2
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1433780476]
 
 [node name="diablitos" parent="." unique_id=296669081 instance=ExtResource("6_n0ab3")]
-position = Vector2(32, -507)
+position = Vector2(249, -546)
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=300973920]
 stream = ExtResource("7_mkw6a")

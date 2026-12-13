@@ -719,7 +719,7 @@ sprite_frames = SubResource("SpriteFrames_ql73s")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1433780476]
 
 [node name="Diab_Lad" type="AnimatedSprite2D" parent="." unique_id=1177102788]
-position = Vector2(-505.00003, 403)
+position = Vector2(-497.00003, 403.00003)
 scale = Vector2(0.5833333, 0.63756615)
 sprite_frames = SubResource("SpriteFrames_v0s4m")
 animation = &"fly_iz"

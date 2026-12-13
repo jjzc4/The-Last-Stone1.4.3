@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b6ylje5lasfro"]
+
+[ext_resource type="Script" uid="uid://bh0elu5qviqt0" path="res://Scripts/pacto.gd" id="1_07bbm"]
+[ext_resource type="VideoStream" uid="uid://wcvhyy880uqb" path="res://Assets/Videos/pacto.ogv" id="2_5v14w"]
+
+[node name="Pacto" type="Control" unique_id=163293258 groups=["sin_inventario"]]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_07bbm")
+
+[node name="Video" type="VideoStreamPlayer" parent="." unique_id=1456826897]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("2_5v14w")
+expand = true
+metadata/_edit_use_anchors_ = true

@@ -8,6 +8,8 @@
 [ext_resource type="AudioStream" uid="uid://bus862v7vwoax" path="res://Assets/sounds/efectsounds/pasosmadera.mp3" id="5_x13es"]
 [ext_resource type="AudioStream" uid="uid://cuyvubopp8qlc" path="res://Assets/sounds/music/Copia de Atmósfera de dia interior.wav" id="7_x13es"]
 [ext_resource type="Texture2D" uid="uid://4tgajncenjsa" path="res://Assets/Escenarios/Dungeon_Tiles.png" id="8_n3otd"]
+[ext_resource type="PackedScene" uid="uid://c7lj42auwqepx" path="res://Scenes/interactable.tscn" id="9_4gjch"]
+[ext_resource type="Script" uid="uid://3ru0thejis4k" path="res://Scripts/instrucciones.gd" id="9_c0wty"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4lr5r"]
 texture = ExtResource("1_4lr5r")
@@ -1098,6 +1100,9 @@ texture = ExtResource("8_n3otd")
 [sub_resource type="TileSet" id="TileSet_nx1o5"]
 sources/1 = SubResource("TileSetAtlasSource_4gjch")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v0s4m"]
+size = Vector2(32, 27.199997)
+
 [node name="Casa cantuña" type="Node2D" unique_id=1671547858]
 
 [node name="Estructura casa" type="TileMapLayer" parent="." unique_id=254653687]
@@ -1124,7 +1129,7 @@ tile_map_data = PackedByteArray("AAD4////AAACAA4AAAD5////AAADAA4AAAD4//7/AAAAAAo
 tile_set = SubResource("TileSet_er7xa")
 
 [node name="Jugador" parent="." unique_id=1881746534 instance=ExtResource("2_71qqu")]
-position = Vector2(54, 16)
+position = Vector2(-31, -59)
 scale = Vector2(1, 1.25)
 
 [node name="Camera2D" type="Camera2D" parent="Jugador" unique_id=1350059980 node_paths=PackedStringArray("capa_mapa")]
@@ -1146,6 +1151,7 @@ wait_time = 0.35
 [node name="Puerta2" type="Area2D" parent="." unique_id=748602949]
 script = ExtResource("5_wvy1m")
 next_scene_path = "res://Scenes/exterior_de_la_casa.tscn"
+entrada = "desde_casa"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Puerta2" unique_id=64340403]
 position = Vector2(84, 11)
@@ -1159,5 +1165,16 @@ autoplay = true
 [node name="sombra" type="TileMapLayer" parent="." unique_id=1559246611]
 tile_map_data = PackedByteArray("AAAFAP//AQARAAYAAGAFAAAAAQARAAYAAGAFAAEAAQARAAYAAGA=")
 tile_set = SubResource("TileSet_nx1o5")
+
+[node name="Instrucciones" type="Area2D" parent="." unique_id=1309749591]
+position = Vector2(4, -53)
+scale = Vector2(1, 1.25)
+script = ExtResource("9_c0wty")
+
+[node name="interactable" parent="Instrucciones" unique_id=296964009 instance=ExtResource("9_4gjch")]
+interact_name = "Espacio para interactuar"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Instrucciones/interactable" unique_id=1393467328]
+shape = SubResource("RectangleShape2D_v0s4m")
 
 [connection signal="body_entered" from="Puerta2" to="Puerta2" method="_on_body_entered"]

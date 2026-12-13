@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dvto31y55wmfl"]
+
+[ext_resource type="Texture2D" uid="uid://bs0fqf5v8ftc8" path="res://Assets/Noche/vela.png" id="1_c7mmq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f53lk"]
+atlas = ExtResource("1_c7mmq")
+region = Rect2(0, 0, 576, 576)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_da1qw"]
+atlas = ExtResource("1_c7mmq")
+region = Rect2(576, 0, 576, 576)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fp7p1"]
+atlas = ExtResource("1_c7mmq")
+region = Rect2(1152, 0, 576, 576)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ql73s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f53lk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_da1qw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fp7p1")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="Gradient" id="Gradient_v0s4m"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_ql73s"]
+gradient = SubResource("Gradient_v0s4m")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 0.5)
+
+[sub_resource type="Animation" id="Animation_c7mmq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PointLight2D:energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [1.2]
+}
+
+[sub_resource type="Animation" id="Animation_f53lk"]
+resource_name = "parpadeo"
+length = 0.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PointLight2D:energy")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.30162227, 0.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [1.0, 1.3, 1.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_da1qw"]
+_data = {
+&"RESET": SubResource("Animation_c7mmq"),
+&"parpadeo": SubResource("Animation_f53lk")
+}
+
+[node name="Vela" type="Node2D" unique_id=467275451]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=50900173]
+scale = Vector2(0.024305556, 0.027777778)
+sprite_frames = SubResource("SpriteFrames_ql73s")
+animation = &"idle"
+frame_progress = 0.90424985
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=867349840]
+color = Color(1, 0.78431374, 0.34117648, 1)
+energy = 1.2
+texture = SubResource("GradientTexture2D_ql73s")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=542096124]
+libraries/ = SubResource("AnimationLibrary_da1qw")
+autoplay = &"parpadeo"
