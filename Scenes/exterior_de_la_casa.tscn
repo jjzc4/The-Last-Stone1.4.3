@@ -750,7 +750,7 @@ shape = SubResource("RectangleShape2D_ql73s")
 [node name="Puerta3" type="Area2D" parent="." unique_id=534008141]
 position = Vector2(-369, -182)
 script = ExtResource("7_q0ict")
-next_scene_path = "res://Scenes/aldeamuerta.tscn"
+next_scene_path = "res://Scenes/aldea_principal.tscn"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Puerta3" unique_id=910595158]
 position = Vector2(249, 26)

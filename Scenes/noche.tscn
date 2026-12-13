@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://dvto31y55wmfl" path="res://Scenes/vela.tscn" id="2_y62av"]
 [ext_resource type="Texture2D" uid="uid://bvphdfqtj8iu7" path="res://Assets/Noche/Caja_cruz.png" id="4_ivufu"]
 [ext_resource type="Texture2D" uid="uid://ccsmu0ubm3cx2" path="res://Assets/Noche/diablo.png" id="5_kuxeu"]
+[ext_resource type="Script" uid="uid://dje61iadbr18a" path="res://Scripts/diablillos.gd" id="6_f3sdk"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
 size = Vector2(67, 65)
@@ -40,6 +41,9 @@ animations = [{
 "name": &"idle",
 "speed": 5.0
 }]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sdhfp"]
+size = Vector2(78, 48.5)
 
 [node name="Noche" unique_id=1578198583 instance=ExtResource("1_8h0ug")]
 
@@ -108,3 +112,14 @@ position = Vector2(3, -163)
 scale = Vector2(1.2330146, 1.1981672)
 sprite_frames = SubResource("SpriteFrames_ql73s")
 animation = &"idle"
+
+[node name="Diablillos" type="StaticBody2D" parent="." index="13" unique_id=694986332]
+position = Vector2(272, -141)
+script = ExtResource("6_f3sdk")
+
+[node name="interactable" parent="Diablillos" index="0" unique_id=302686813 instance=ExtResource("2_m4ga1")]
+interact_name = "Enfrentar a los diablillos"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Diablillos/interactable" index="0" unique_id=174159185]
+position = Vector2(2, 3)
+shape = SubResource("RectangleShape2D_sdhfp")
