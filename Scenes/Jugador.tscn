@@ -317,8 +317,8 @@ script = ExtResource("1_na3lr")
 position = Vector2(-3, -9.000001)
 scale = Vector2(0.14416935, 0.13244048)
 sprite_frames = SubResource("SpriteFrames_ql73s")
-animation = &"c izq"
-frame_progress = 0.69706637
+animation = &"C dere"
+autoplay = "C dere"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=416847009]
 position = Vector2(-0.5, -3.5000005)

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cw0tlfoo5n3m0"]
 
 [ext_resource type="Script" uid="uid://b3hlgs85hra45" path="res://Scripts/creditos.gd" id="1_eml6v"]
+[ext_resource type="AudioStream" uid="uid://o7sy0fps682x" path="res://Assets/sounds/music/créditos.wav" id="2_ykkye"]
 
 [node name="Creditos" type="Control" unique_id=361831696]
 layout_mode = 3
@@ -8,3 +9,8 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_eml6v")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1833888658]
+stream = ExtResource("2_ykkye")
+volume_db = -16.0
+autoplay = true
