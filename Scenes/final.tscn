@@ -2,8 +2,8 @@
 
 [ext_resource type="Script" uid="uid://cv1po0pu8qx8w" path="res://Scripts/final.gd" id="1_trmy6"]
 [ext_resource type="FontFile" uid="uid://dh1jjlj76y2s1" path="res://Assets/boldpixels.ttf" id="2_adj38"]
-[ext_resource type="VideoStream" uid="uid://k15efkt366ba" path="res://Assets/Videos/final_bueno.ogv" id="2_wgkft"]
-[ext_resource type="VideoStream" uid="uid://daj80ggnigjeu" path="res://Assets/Videos/final_malo.ogv" id="3_k2yra"]
+[ext_resource type="VideoStream" uid="uid://cx5e7a2e6hf6p" path="res://Assets/Videos/final_bueno.ogv" id="2_wgkft"]
+[ext_resource type="VideoStream" uid="uid://umcrtdqul4lc" path="res://Assets/Videos/final_malo.ogv" id="3_k2yra"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_ql73s"]
 font = ExtResource("2_adj38")

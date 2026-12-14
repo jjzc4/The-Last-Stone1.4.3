@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b6ylje5lasfro"]
 
 [ext_resource type="Script" uid="uid://bh0elu5qviqt0" path="res://Scripts/pacto.gd" id="1_07bbm"]
-[ext_resource type="VideoStream" uid="uid://wcvhyy880uqb" path="res://Assets/Videos/pacto.ogv" id="2_5v14w"]
+[ext_resource type="VideoStream" uid="uid://v4aqm56xaaqy" path="res://Assets/Videos/pacto.ogv" id="2_5v14w"]
 
 [node name="Pacto" type="Control" unique_id=163293258 groups=["sin_inventario"]]
 process_mode = 3
