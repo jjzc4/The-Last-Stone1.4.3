@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cojpkdbmn40y4"]
 
 [ext_resource type="Script" uid="uid://ddx6rhwlukbmp" path="res://Scripts/intro.gd" id="1_b226h"]
+[ext_resource type="VideoStream" uid="uid://crr7bik76mq53" path="res://Assets/Videos/intro.ogv" id="2_duh1u"]
 
 [node name="intro" type="Control" unique_id=583517524]
 layout_mode = 3
@@ -8,3 +9,10 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_b226h")
+VIDEO1 = ExtResource("2_duh1u")
+
+[node name="Video" type="VideoStreamPlayer" parent="." unique_id=1606596891]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+expand = true
