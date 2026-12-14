@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://7benxn4ea4f2" path="res://Assets/Escenarios/Floors_Tiles.png" id="2_qri27"]
 [ext_resource type="PackedScene" uid="uid://ceov0u4uqq6vo" path="res://Scenes/Jugador.tscn" id="3_yfchu"]
 [ext_resource type="AudioStream" uid="uid://bus862v7vwoax" path="res://Assets/sounds/efectsounds/pasosmadera.mp3" id="4_ro4mc"]
-[ext_resource type="Texture2D" uid="uid://dbh2wb0ekmm7l" path="res://Assets/Escenarios/aldeaprincipal/igl.png" id="5_mbi3e"]
+[ext_resource type="Texture2D" uid="uid://bqgujlnakcw1f" path="res://Assets/Escenarios/aldeaprincipal/igleconstru.png" id="5_mbi3e"]
 [ext_resource type="Texture2D" uid="uid://bqgujlnakcw1f" path="res://Assets/Escenarios/aldeaprincipal/igleconstru.png" id="6_gn4k6"]
 [ext_resource type="Script" uid="uid://c4i1dbetq4tno" path="res://Scripts/puerta.gd" id="7_gj1y5"]
 [ext_resource type="Script" uid="uid://dcbyv6vqe0wk4" path="res://Scripts/pasar_a_la_noche.gd" id="8_3bmk2"]
