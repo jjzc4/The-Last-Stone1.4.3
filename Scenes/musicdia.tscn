@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://3cv2mov7ewqo"]
+
+[ext_resource type="AudioStream" uid="uid://b1vkv3pnr5tuw" path="res://Assets/sounds/music/Copia de Atmósfera Día Exterior 2.0.wav" id="1_qn4av"]
+
+[node name="musicdia" type="Node2D" unique_id=1621121341]
+
+[node name="dia" type="AudioStreamPlayer2D" parent="." unique_id=1468368200]
+stream = ExtResource("1_qn4av")
+autoplay = true

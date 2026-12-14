@@ -14,8 +14,9 @@
 [ext_resource type="PackedScene" uid="uid://ctmrahvmimx34" path="res://Scenes/Juan.tscn" id="12_iwr5a"]
 [ext_resource type="PackedScene" uid="uid://3cjl5crrbxau" path="res://Scenes/Hillary.tscn" id="13_joocm"]
 [ext_resource type="Script" uid="uid://b10ep0k58l01l" path="res://Scripts/recolectable_secreto.gd" id="14_2lnvf"]
+[ext_resource type="AudioStream" uid="uid://b1vkv3pnr5tuw" path="res://Assets/sounds/music/Copia de Atmósfera Día Exterior 2.0.wav" id="15_iwr5a"]
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qri27"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iwr5a"]
 texture = ExtResource("1_n4qln")
 0:0/0 = 0
 0:1/0 = 0
@@ -930,7 +931,7 @@ texture = ExtResource("1_n4qln")
 18:43/0 = 0
 18:44/0 = 0
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yfchu"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_joocm"]
 texture = ExtResource("2_qri27")
 0:0/0 = 0
 0:1/0 = 0
@@ -1405,10 +1406,10 @@ texture = ExtResource("2_qri27")
 
 [sub_resource type="TileSet" id="TileSet_ql73s"]
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_qri27")
-sources/1 = SubResource("TileSetAtlasSource_yfchu")
+sources/0 = SubResource("TileSetAtlasSource_iwr5a")
+sources/1 = SubResource("TileSetAtlasSource_joocm")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gn4k6"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s5v3e"]
 texture = ExtResource("5_mbi3e")
 67:1/0 = 0
 68:1/0 = 0
@@ -11076,7 +11077,7 @@ texture = ExtResource("5_mbi3e")
 85:91/0 = 0
 86:91/0 = 0
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gj1y5"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_06hgm"]
 texture = ExtResource("6_gn4k6")
 67:1/0 = 0
 68:1/0 = 0
@@ -21905,10 +21906,10 @@ texture = ExtResource("6_gn4k6")
 
 [sub_resource type="TileSet" id="TileSet_uqy3v"]
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_gn4k6")
-sources/1 = SubResource("TileSetAtlasSource_gj1y5")
+sources/0 = SubResource("TileSetAtlasSource_s5v3e")
+sources/1 = SubResource("TileSetAtlasSource_06hgm")
 
-[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_p3wif"]
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gnsi8"]
 texture = ExtResource("2_qri27")
 1:0/0 = 0
 2:0/0 = 0
@@ -22173,7 +22174,7 @@ texture = ExtResource("2_qri27")
 
 [sub_resource type="TileSet" id="TileSet_nx1o5"]
 physics_layer_0/collision_layer = 1
-sources/0 = SubResource("TileSetAtlasSource_p3wif")
+sources/0 = SubResource("TileSetAtlasSource_gnsi8")
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_p3wif"]
 size = Vector2(20, 29)
@@ -22323,5 +22324,9 @@ interact_name = "Recoger agua bendita"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Agua bendita/interactable" unique_id=138895799]
 shape = SubResource("CircleShape2D_s5v3e")
+
+[node name="musicadia" type="AudioStreamPlayer2D" parent="." unique_id=1644710539]
+stream = ExtResource("15_iwr5a")
+autoplay = true
 
 [connection signal="body_entered" from="Puerta" to="Puerta" method="_on_body_entered"]

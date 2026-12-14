@@ -214,19 +214,23 @@ script = ExtResource("1_fjuus")
 escena_piedra = ExtResource("2_mkw6a")
 
 [node name="Fondo" type="Sprite2D" parent="." unique_id=309509465]
-position = Vector2(1.499989, -0.50001156)
+position = Vector2(7, -101)
 scale = Vector2(0.43043157, 0.42791)
 texture = ExtResource("1_urv8n")
 
+[node name="Camera2D" type="Camera2D" parent="Fondo" unique_id=1433780476]
+position = Vector2(-3.484849, 1.1684971)
+scale = Vector2(2.3232496, 2.33694)
+
 [node name="Cantuña" type="AnimatedSprite2D" parent="." unique_id=580854523]
-position = Vector2(-89.5, 234.75)
+position = Vector2(-84.00001, 120)
 scale = Vector2(0.9776786, 0.8607843)
 sprite_frames = SubResource("SpriteFrames_qnw0n")
 animation = &"idle"
 frame_progress = 0.482584
 
 [node name="Resortera" type="AnimatedSprite2D" parent="." unique_id=1741671013]
-position = Vector2(-6, 196)
+position = Vector2(-12, 87)
 sprite_frames = SubResource("SpriteFrames_k62yw")
 animation = &"stone_grab"
 frame_progress = 0.4171833
@@ -234,8 +238,6 @@ frame_progress = 0.4171833
 [node name="Punto disparo" type="Marker2D" parent="Resortera" unique_id=437666593]
 position = Vector2(-57, 245)
 gizmo_extents = 773.2
-
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1433780476]
 
 [node name="diablitos" parent="." unique_id=296669081 groups=["SIN_RELOJ"] instance=ExtResource("6_n0ab3")]
 position = Vector2(249, -546)

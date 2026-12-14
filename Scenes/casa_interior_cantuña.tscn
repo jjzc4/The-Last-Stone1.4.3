@@ -1129,7 +1129,7 @@ tile_map_data = PackedByteArray("AAD4////AAACAA4AAAD5////AAADAA4AAAD4//7/AAAAAAo
 tile_set = SubResource("TileSet_er7xa")
 
 [node name="Jugador" parent="." unique_id=1881746534 instance=ExtResource("2_71qqu")]
-position = Vector2(-31, -59)
+position = Vector2(58, 19)
 scale = Vector2(1, 1.25)
 
 [node name="Camera2D" type="Camera2D" parent="Jugador" unique_id=1350059980 node_paths=PackedStringArray("capa_mapa")]

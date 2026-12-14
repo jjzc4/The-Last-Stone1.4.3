@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yn2qpuwtvhen"
-path="res://.godot/imported/sprites Cantuña Run.png-094dd984542c107aa734b955d7e1b2e7.ctex"
+uid="uid://dysmxuwscow3t"
+path="res://.godot/imported/index.apple-touch-icon.png-b21a756d869f84af832970a74d8371bc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/sprites Cantuña Run.png"
-dest_files=["res://.godot/imported/sprites Cantuña Run.png-094dd984542c107aa734b955d7e1b2e7.ctex"]
+source_file="res://docs/index.apple-touch-icon.png"
+dest_files=["res://.godot/imported/index.apple-touch-icon.png-b21a756d869f84af832970a74d8371bc.ctex"]
 
 [params]
 

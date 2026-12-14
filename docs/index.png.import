@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://f87ep6cbhcvy"
-path="res://.godot/imported/cosasdestruidas2.png-fd8e03a56ab980367ecf7b2620fc0f66.ctex"
+uid="uid://dkcyissejvrxe"
+path="res://.godot/imported/index.png-0c78d14d192abe5f22f8c25928ca1ab8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Escenarios/aldeamuerta/cosasdestruidas2.png"
-dest_files=["res://.godot/imported/cosasdestruidas2.png-fd8e03a56ab980367ecf7b2620fc0f66.ctex"]
+source_file="res://docs/index.png"
+dest_files=["res://.godot/imported/index.png-0c78d14d192abe5f22f8c25928ca1ab8.ctex"]
 
 [params]
 
