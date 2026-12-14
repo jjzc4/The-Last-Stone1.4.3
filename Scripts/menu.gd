@@ -3,7 +3,7 @@ extends Control
 #Boton de jugar
 func _on_play_pressed() -> void:
 	GameState.reiniciar()
-	get_tree().change_scene_to_file("res://Scenes/casa_interior_cantuña.tscn")
+	get_tree().change_scene_to_file("res://Scenes/intro.tscn")
 
 #Boton de configuraciones
 func _on_options_pressed() -> void:

@@ -3,7 +3,7 @@ extends CanvasLayer
 
 const NOCHE := 180.0  # 3 minutos
 # Escenas donde no se muestra ni corre el tiempo.
-const SIN_RELOJ := ["MENU.tscn", "opciones.tscn", "pacto.tscn", "final.tscn", "creditos.tscn"]
+const SIN_RELOJ := ["MENU.tscn", "opciones.tscn", "intro.tscn", "pacto.tscn", "final.tscn", "creditos.tscn", "secreto.tscn"]
 
 var tiempo_noche := NOCHE
 var label: Label

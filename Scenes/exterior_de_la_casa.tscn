@@ -1250,7 +1250,7 @@ collision_layer = 3
 collision_mask = 3
 
 [node name="Puerta a casa" type="Area2D" parent="." unique_id=84135948]
-position = Vector2(1, -2)
+position = Vector2(2, 5)
 script = ExtResource("7_q0ict")
 next_scene_path = "res://Scenes/casa_interior_cantuña.tscn"
 entrada = "desde_exterior_de_la_casa"

@@ -8,7 +8,7 @@ extends Node2D
 @onready var contenedor_diablillos: Node2D = $diablillos
 
 var diablillos_derrotados: int = 0
-var total_diablillos: int = 5
+var total_diablillos: int = 14
 var puede_disparar: bool = true
 
 func _ready() -> void:
@@ -51,8 +51,8 @@ func _on_diablillo_derrotado() -> void:
 	diablillos_derrotados += 1
 	print("Diablillos caídos: ", diablillos_derrotados, " / ", total_diablillos)
 	
-	if diablillos_derrotados >= 5:
-		set_process_input(false)  # ya no se puede disparar
+	if diablillos_derrotados == total_diablillos:
+		set_process_input(false)
 		GameState.tiene_ladrillo = true
 		GameState.diablillos_completado = true
 		await get_tree().create_timer(2.0).timeout

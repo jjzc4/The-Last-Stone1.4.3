@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://diavavip3e31" path="res://Scenes/Josue.tscn" id="11_2lnvf"]
 [ext_resource type="PackedScene" uid="uid://ctmrahvmimx34" path="res://Scenes/Juan.tscn" id="12_iwr5a"]
 [ext_resource type="PackedScene" uid="uid://3cjl5crrbxau" path="res://Scenes/Hillary.tscn" id="13_joocm"]
+[ext_resource type="Script" uid="uid://b10ep0k58l01l" path="res://Scripts/recolectable_secreto.gd" id="14_2lnvf"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qri27"]
 texture = ExtResource("1_n4qln")
@@ -22180,6 +22181,17 @@ size = Vector2(20, 29)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ql73s"]
 size = Vector2(88, 43)
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_2lnvf"]
+radius = 15.033297
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_iwr5a"]
+radius = 18.027756
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_joocm"]
+radius = 21.095022
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_s5v3e"]
+
 [node name="Aldea principal" type="Node2D" unique_id=1578198583]
 
 [node name="Decoraciones2" type="TileMapLayer" parent="." unique_id=290005365]
@@ -22269,5 +22281,47 @@ position = Vector2(319, 41)
 
 [node name="Hillary" parent="." unique_id=1209756851 instance=ExtResource("13_joocm")]
 position = Vector2(190, 156)
+
+[node name="Pieza1" type="Area2D" parent="." unique_id=1660536613]
+z_index = 1
+position = Vector2(-250, 105)
+script = ExtResource("14_2lnvf")
+
+[node name="interactable" parent="Pieza1" unique_id=771136680 instance=ExtResource("9_ocmsi")]
+interact_name = "Recoger pieza"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pieza1/interactable" unique_id=1190351813]
+shape = SubResource("CircleShape2D_2lnvf")
+
+[node name="Pieza2" type="Area2D" parent="." unique_id=912781645]
+position = Vector2(231, 103)
+script = ExtResource("14_2lnvf")
+
+[node name="interactable" parent="Pieza2" unique_id=1553247143 instance=ExtResource("9_ocmsi")]
+interact_name = "Recoger pieza"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pieza2/interactable" unique_id=264322598]
+shape = SubResource("CircleShape2D_iwr5a")
+
+[node name="Pieza3" type="Area2D" parent="." unique_id=493450198]
+position = Vector2(412, -45)
+script = ExtResource("14_2lnvf")
+
+[node name="interactable" parent="Pieza3" unique_id=2105348628 instance=ExtResource("9_ocmsi")]
+interact_name = "Recoger pieza"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pieza3/interactable" unique_id=1326239507]
+shape = SubResource("CircleShape2D_joocm")
+
+[node name="Agua bendita" type="Area2D" parent="." unique_id=1140095484]
+position = Vector2(160, 165)
+script = ExtResource("14_2lnvf")
+tipo = "agua"
+
+[node name="interactable" parent="Agua bendita" unique_id=66046993 instance=ExtResource("9_ocmsi")]
+interact_name = "Recoger agua bendita"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Agua bendita/interactable" unique_id=138895799]
+shape = SubResource("CircleShape2D_s5v3e")
 
 [connection signal="body_entered" from="Puerta" to="Puerta" method="_on_body_entered"]

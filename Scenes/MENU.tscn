@@ -34,16 +34,6 @@ layout_mode = 2
 theme_override_font_sizes/font_size = 23
 text = "JUGAR"
 
-[node name="Options" type="Button" parent="Botones" unique_id=1545227465]
-layout_mode = 2
-theme_override_font_sizes/font_size = 23
-text = "CONFIGURACIONES"
-
-[node name="Quit" type="Button" parent="Botones" unique_id=175352059]
-layout_mode = 2
-theme_override_font_sizes/font_size = 23
-text = "SALIR"
-
 [node name="MenuRpg" type="Sprite2D" parent="." unique_id=1649134195]
 texture = ExtResource("1_vlheg")
 
@@ -58,5 +48,3 @@ volume_db = -80.0
 script = ExtResource("4_d4a25")
 
 [connection signal="pressed" from="Botones/Play" to="." method="_on_play_pressed"]
-[connection signal="pressed" from="Botones/Options" to="." method="_on_options_pressed"]
-[connection signal="pressed" from="Botones/Quit" to="." method="_on_quit_pressed"]
